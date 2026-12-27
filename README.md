@@ -26,13 +26,19 @@ I develop and evaluate AI systems through research-oriented and applied engineer
 | [Sentence Similarity Engine](https://github.com/MansourehFahimi/Sentence-Similarity-Engine) | **Team project.** C++17 sentence matching and search optimization. My contribution included the brute-force baseline, Phase A algorithm optimization, runtime benchmarking and correctness testing. |
 | [Bookstore Kubernetes API](https://github.com/MansourehFahimi/Bookstore-Kubernetes-API) | **Independent project.** End-to-end Flask REST API with MongoDB, Docker, Kubernetes, persistent storage and testing. |
 
+<p align="left">
+  <img src="./assets/efficientcaps-test-results.svg" alt="EfficientCaps final clean test: 97.48% accuracy, 96.53% Macro F1 and 12,630 test images." width="760">
+</p>
+
 ## Current work
 
 **Undergraduate Capstone — DeRA-Joint (RAG) · In progress**
 
 A team research project exploring retrieval-augmented generation and retrieval routing, focusing on when retrieval helps or harms answer quality in LLM-based systems.
 
-[Keep up with my projects and research portfolio](https://mansourehfahimi.github.io/portfolio/).
+**My responsibility:** Feature fusion, design and development of the trainable relational encoder, and representation ablation experiments to evaluate the contribution of internal decision features and their interactions to joint decision modeling.
+
+[View the capstone overview](https://mansourehfahimi.github.io/portfolio/?project=dera&lang=en).
 
 ## Technical skills
 
