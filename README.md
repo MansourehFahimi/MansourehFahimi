@@ -27,7 +27,7 @@ I develop and evaluate AI systems through research-oriented and applied engineer
 | [Bookstore Kubernetes API](https://github.com/MansourehFahimi/Bookstore-Kubernetes-API) | **Independent project.** End-to-end Flask REST API with MongoDB, Docker, Kubernetes, persistent storage and testing. |
 
 <p align="left">
-  <img src="./assets/efficientcaps-test-results.svg" alt="EfficientCaps final clean test: 97.48% accuracy, 96.53% Macro F1 and 12,630 test images." width="760">
+  <img src="./assets/efficientcaps-test-results.png" alt="EfficientCaps final clean test: 97.48% accuracy, 96.53% Macro F1 and 12,630 test images." width="760">
 </p>
 
 ## Current work
@@ -68,9 +68,9 @@ Tools and technologies I have worked with through academic projects, coursework 
 ## Selected verified credentials
 
 <p>
-  <a href="https://www.credly.com/badges/49607ecb-6737-4088-8e79-2e3c2dcdb0b7"><img src="https://images.credly.com/images/973d7ca2-c74e-4f2c-8be8-80b32bbe18f3/Coursera_20IBM_20Deep_20Learning_20with_20PyTorch_20Keras_20and_20Tensorflow_20Prof_20Cert.png" width="105" alt="IBM Deep Learning Professional Certificate"></a>
-  <a href="https://www.credly.com/badges/d7efae0e-1660-46a8-9723-91d583458fd7"><img src="https://images.credly.com/images/3e91c6f6-1d05-4b40-9005-4344e35edaff/Coursera_20Advanced_20Deep_20Learning_20Specialist.png" width="105" alt="Advanced Deep Learning Specialist"></a>
-  <a href="https://www.credly.com/badges/d543bad6-adfe-4eb9-bf7d-2591bbfd66f9"><img src="https://images.credly.com/images/a182504c-d74d-4d7c-8059-7401184fadf7/AI_Engineering_Deep_Learning_Capstone.png" width="105" alt="AI Capstone Project with Deep Learning"></a>
+  <a href="https://www.credly.com/badges/49607ecb-6737-4088-8e79-2e3c2dcdb0b7"><img src="./assets/ibm-deep-learning-professional.png" width="105" alt="IBM Deep Learning Professional Certificate"></a>
+  <a href="https://www.credly.com/badges/d7efae0e-1660-46a8-9723-91d583458fd7"><img src="./assets/advanced-deep-learning-specialist.png" width="105" alt="Advanced Deep Learning Specialist"></a>
+  <a href="https://www.credly.com/badges/d543bad6-adfe-4eb9-bf7d-2591bbfd66f9"><img src="./assets/ai-capstone-deep-learning.png" width="105" alt="AI Capstone Project with Deep Learning"></a>
 </p>
 
 - [IBM Deep Learning Professional Certificate](https://www.credly.com/badges/49607ecb-6737-4088-8e79-2e3c2dcdb0b7)
