@@ -51,7 +51,6 @@ Tools and technologies I have worked with through academic projects, coursework 
 | AI methods | Machine learning, computer vision, NLP, capsule networks, Whisper, LLMs, RAG, model evaluation |
 | Databases & backend | MongoDB, SQLite, PyMongo, Flask, REST APIs |
 | Software engineering & deployment | Git, GitHub, GitHub Actions, Docker, Kubernetes, CMake, algorithm optimization, testing |
-| Development environments | Jupyter Notebook, Google Colab, VS Code, RStudio |
 
 ## Selected verified credentials
 
