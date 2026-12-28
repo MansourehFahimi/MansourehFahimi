@@ -27,7 +27,11 @@ I develop and evaluate AI systems through research-oriented and applied engineer
 | [Bookstore Kubernetes API](https://github.com/MansourehFahimi/Bookstore-Kubernetes-API) | **Independent project.** End-to-end Flask REST API with MongoDB, Docker, Kubernetes, persistent storage and testing. |
 
 <p align="left">
-  <img src="./assets/efficientcaps-test-results.png" alt="EfficientCaps final clean test: 97.48% accuracy, 96.53% Macro F1 and 12,630 test images." width="760">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/efficientcaps-test-results-dark.png">
+    <source media="(prefers-color-scheme: light)" srcset="./assets/efficientcaps-test-results-light.png">
+    <img src="./assets/efficientcaps-test-results-light.png" alt="EfficientCaps final clean test: 97.48% accuracy, 96.53% Macro F1 and 12,630 test images." width="760">
+  </picture>
 </p>
 
 ## Current work
